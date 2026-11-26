@@ -1,0 +1,6 @@
+{
+  "name": "Probashi Dalal — Expatriate Fraud & Broker Exposure Portal",
+  "description": "Exposing Fraudsters & Broker Syndicates: An Awareness & Whistleblower Platform for Bangladeshi Expatriates (proboshidalal.com).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
